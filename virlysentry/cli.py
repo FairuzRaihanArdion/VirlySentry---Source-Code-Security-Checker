@@ -18,7 +18,7 @@ BANNER = r"""
    \_/ |_|_|  |_|\__, | \__/\___|_| |_|\__|_|   \__, |
                  |___/                          |___/ 
         Devs : KaguraV01d 
-                 Github : https://github.com/FairuzRaihanArdion
+                 Github : https://github.com/fairuzardion
 """
 
 
