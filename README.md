@@ -21,7 +21,7 @@ For every finding, VirlySentry reports:
 ## Installation
 
 ```bash
-git clone https://github.com/FairuzRaihanArdion/VirlySentry_SourceCodeScanner
+git clone https://github.com/fairuzardion/VirlySentry_SourceCodeScanner
 cd VirlySentry_SourceCodeScanner
 pip install -r requirements.txt
 pip install .
